@@ -40,3 +40,9 @@ Lamport clock (`lc`). `view.html` is the viewer generated for the run.
 Before publishing, local paths were replaced by `<repo>` or `<home>`, private IP addresses by
 `<homelab-ip>` and the local user name by `<user>`. The XMPP broker database (`broker.db`) was
 left out. Nothing else was changed.
+
+## License
+
+The data in this repository is released under the
+[Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)
+license (CC BY 4.0); see `LICENSE`. When using it, cite the paper above.
