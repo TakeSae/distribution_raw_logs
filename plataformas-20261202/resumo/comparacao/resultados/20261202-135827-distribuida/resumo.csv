@@ -1,0 +1,4 @@
+medida,plataforma,n,rtt_ms,rtt_ms_p25,rtt_ms_p75,rtt_ms_p95,pronto_s,pronto_s_p25,pronto_s_p75,rss_mb,rss_mb_p25,rss_mb_p75,cpu_eco_s,cpu_eco_s_p25,cpu_eco_s_p75,cpu_cliente_s,cpu_cliente_s_p25,cpu_cliente_s_p75,conexoes,tentativas_extras,msg_s,msg_s_p25,msg_s_p75,recebidas_min,envio_a_cada_ms,envio_a_cada_ms_p25,envio_a_cada_ms_p75,receberam_min
+rtt,sarl,5,0.8735,0.6359,1.3133,2.522,2.2127,2.1795,2.2138,249.0,248.0,260.6,6.981,6.8816,7.25,5.3142,5.2069,5.3557,1,0,,,,,,,,
+vazao,sarl,5,,,,,2.1928,2.1803,2.2069,246.4,245.45,254.35,7.2411,6.936,7.4477,6.2078,6.0244,6.4696,1,0,9615.3982,9391.5318,9854.3653,1,,,,
+escala,sarl,5,,,,,2.2483,2.2443,2.3166,266.9,265.4,271.65,7.2672,7.0834,7.4718,4.7614,4.6491,4.9407,1,0,,,,,21.0001,19.5,22.5,50

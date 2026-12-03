@@ -1,0 +1,10 @@
+{
+ "maquinas": [
+  "w-maspy-node1@localhost",
+  "w-maspy-node2@localhost",
+  "w-maspy-saeki@localhost"
+ ],
+ "tamanhos": "3x6,5x25,10x50",
+ "reps": 30,
+ "extra": {}
+}

@@ -1,0 +1,38 @@
+[
+ {
+  "condicao": "mono",
+  "nos": 1,
+  "n": 10,
+  "makespan_s": 18.087,
+  "ic_lo": 17.899,
+  "ic_hi": 18.318,
+  "speedup": 1.0
+ },
+ {
+  "condicao": "d1",
+  "nos": 1,
+  "n": 10,
+  "makespan_s": 18.078,
+  "ic_lo": 17.852,
+  "ic_hi": 18.433,
+  "speedup": 1.0004978426817126
+ },
+ {
+  "condicao": "d3",
+  "nos": 3,
+  "n": 10,
+  "makespan_s": 11.6585,
+  "ic_lo": 10.807,
+  "ic_hi": 13.183,
+  "speedup": 1.551400265900416
+ },
+ {
+  "condicao": "d6",
+  "nos": 6,
+  "n": 10,
+  "makespan_s": 5.4655000000000005,
+  "ic_lo": 5.339,
+  "ic_hi": 5.562,
+  "speedup": 3.309303814838532
+ }
+]
